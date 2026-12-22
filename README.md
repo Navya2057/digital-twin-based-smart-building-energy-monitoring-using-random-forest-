@@ -79,16 +79,15 @@ The project uses the public **UCI Appliances Energy Prediction** dataset (Candan
 │   ├── features.py             # calendar, lag and rolling features
 │   ├── train.py                # model training, evaluation, model export
 │   └── twin.py                 # twin logic: state buffer, forecasting, alerts
-├── models/                     # trained model files (created by train.py)
-└── paper/                      # (optional) manuscript, experiment and figure scripts
+└── models/                     # trained model files
 ```
 
 ## Installation
 Requires **Python 3.10+**.
 
 ```bash
-git clone <your-repository-url>
-cd <repository-folder>
+git clone https://github.com/Navya2057/digital-twin-based-smart-building-energy-monitoring-using-random-forest-.git
+cd digital-twin-based-smart-building-energy-monitoring-using-random-forest-
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -113,13 +112,7 @@ Open the local URL printed in the terminal. Use the controls to step through or 
 jupyter notebook notebooks/eda_and_walkthrough.ipynb
 ```
 
-**4. (Optional) Reproduce the paper experiments**
-```bash
-cd paper/code
-python run_experiments.py --raw ../data/energydata_complete.csv --out ../results
-python make_figures.py
-python make_tables.py
-```
+The manuscript experiment scripts are not included in this repository. The trained model, preprocessing code, notebook, and Streamlit app are.
 
 ## Evaluation methodology
 - **Chronological, leakage-aware:** test data always follows training data. Rolling-mean features use only past values (shifted by one step).
@@ -165,9 +158,9 @@ Results come from a single house over about 4.5 months and should not be general
 - [ ] Evaluation on real labelled faults
 
 ## Author
-- **Navya Vashistha
-
-IILM University, Greater Noida, India.
+**Navya Vashistha**  
+IILM University, Greater Noida, India.  
+[GitHub](https://github.com/Navya2057) · [LinkedIn](https://linkedin.com/in/navya-vashistha-71386629b)
 
 ## Citation and acknowledgments
 If you use this work or the dataset, please cite:
@@ -175,7 +168,7 @@ If you use this work or the dataset, please cite:
 - L. M. Candanedo, V. Feldheim, and D. Deramaix, "Data driven prediction models of energy use of appliances in a low-energy house," *Energy and Buildings*, vol. 140, pp. 81–97, 2017. doi: 10.1016/j.enbuild.2017.01.083
 - W. Kritzinger et al., "Digital twin in manufacturing: A categorical literature review and classification," *IFAC-PapersOnLine*, vol. 51, no. 11, pp. 1016–1022, 2018. doi: 10.1016/j.ifacol.2018.08.474
 
-Parts of the documentation, code and manuscript were drafted with the assistance of an AI language model (Claude, Anthropic); the authors reviewed and take responsibility for the content.
+Parts of the documentation, code and manuscript were drafted with the assistance of an AI language model (Claude, Anthropic). The author reviewed the material and is responsible for the content.
 
 ## License
-Add a `LICENSE` file (for example MIT) to the repository. The UCI dataset is subject to its own license terms; check the dataset page before redistributing it.
+Code in this repository is released under the MIT License. See [LICENSE](LICENSE). The UCI dataset is subject to its own license terms; check the dataset page before redistributing it.
